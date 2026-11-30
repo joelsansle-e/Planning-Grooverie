@@ -41,7 +41,7 @@ const musicianProfiles = {
         bio: "Non content d'encombrer la scène avec une basse ET un keybass comme si un seul instrument ne suffisait pas, Tony carbure exclusivement aux buckets de KFC et à la cuisine asiatique.\n\nEntre deux morceaux, son passe-temps favori consiste à imiter JP — une performance vocale qui, au fil du temps, dérive lentement mais sûrement vers le Père Fouras.",
         quote: "« AAAaaaaahhhHHHHhhhaaaaaaa (imitation JP) »"
     },
-    "pierre-louis": {
+    "pl": {
         role: "Clavier",
         photo: "photos/pl.png",
         instrument: "Doigts supersoniques",
