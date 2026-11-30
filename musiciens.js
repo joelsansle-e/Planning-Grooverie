@@ -11,13 +11,13 @@ const musicianProfiles = {
         photo: "photos/shan.png",
         instrument: "Baguettes magiques qui ajoutent 15dB à la snare",
         bio: "Batteur à l'énergie débordante, Shan conçoit la batterie comme un sport de contact où chaque frappe compte double et chaque solo mérite son propre entracte.\n\nReconnaissable à son légendaire t-shirt subtilement détourné en « Rum & Ass », il ne monte jamais sur scène sans son kit de survie réglementaire : Haribo, fromage et mini-saucissons.",
-        quote: "« Qui est chaud pour un baby ? »"
+        quote: "« C'est qui Jo ? »"
     },
     "mat": {
         role: "Batterie",
         photo: "photos/mat.png",
         instrument: "Métronome",
-        bio: "Plus ancien membre de l'équipage, Mat pilote les fûts avec l'assurance des vétérans et une discothèque idéale bloquée dans les années 90.\n\nQuand il ne pose pas un groove old school redoutable, il occupe le reste de son temps à tester la résistance mentale du groupe avec ses blagues graveleuses et ses punchlines de daron.",
+        bio: "Plus ancien membre de l'équipage, Mat pilote les fûts avec l'assurance des vétérans et une discothèque idéale des années 90.\n\nQuand il ne pose pas un groove old school redoutable, il occupe le reste de son temps à tester la résistance mentale du groupe avec ses blagues graveleuses et ses punchlines de daron.",
         quote: "« .»"
     },
     "jo": {
